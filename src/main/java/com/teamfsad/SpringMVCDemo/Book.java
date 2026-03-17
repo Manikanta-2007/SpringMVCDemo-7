@@ -4,16 +4,14 @@ public class Book {
     private int id;
     private String title;
     private String author;
-    private double price;
 
     public Book() {
     }
 
-    public Book(int id, String title, String author, double price) {
+    public Book(int id, String title, String author) {
         this.id = id;
         this.title = title;
         this.author = author;
-        this.price = price;
     }
 
     public int getId() {
@@ -38,13 +36,5 @@ public class Book {
 
     public void setAuthor(String author) {
         this.author = author;
-    }
-
-    public double getPrice() {
-        return price;
-    }
-
-    public void setPrice(double price) {
-        this.price = price;
     }
 }
